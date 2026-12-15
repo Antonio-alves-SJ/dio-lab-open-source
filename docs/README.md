@@ -26,7 +26,7 @@ Atualmente estou finalizando meu TCC e aprendendo a contribuir com projetos Open
 
 ## 📫 Contato
 
-[![GitHub](https://img.shields.io/badge/GitHub-SEU_USERNAME-181717?style=flat&logo=github)](https://github.com/SEU_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-SEU_USERNAME-181717?style=flat&logo=github)]((https://github.com/Antonio-alves-SJ))
 
 ---
 
