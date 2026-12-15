@@ -22,11 +22,12 @@ Atualmente estou finalizando meu TCC e aprendendo a contribuir com projetos Open
 
 ## 📊 Estatísticas no GitHub
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=SEU_USERNAME&show_icons=true&theme=dark)
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?Antonio-alves-SJ&show_icons=true&theme=dark)
 
 ## 📫 Contato
 
-[![GitHub]((https://github.com/Antonio-alves-SJ))
+[![GitHub](https://img.shields.io/badge/GitHub-SEU_USERNAME-181717?style=flat&logo=github)](https://github.com/Antonio-alves-SJ)
+ 
 
 ---
 
